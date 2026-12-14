@@ -1,0 +1,39 @@
+{
+    "total_cleaned_listings": 48884,
+    "borough_price_stats": {
+        "Bronx": {
+            "mean": 87.58,
+            "min": 10,
+            "max": 2500
+        },
+        "Brooklyn": {
+            "mean": 124.44,
+            "min": 10,
+            "max": 10000
+        },
+        "Manhattan": {
+            "mean": 196.88,
+            "min": 10,
+            "max": 10000
+        },
+        "Queens": {
+            "mean": 99.52,
+            "min": 10,
+            "max": 10000
+        },
+        "Staten Island": {
+            "mean": 114.81,
+            "min": 13,
+            "max": 5000
+        }
+    },
+    "room_type_counts": {
+        "Entire home/apt": 25407,
+        "Private room": 22319,
+        "Shared room": 1158
+    },
+    "top_neighbourhood": {
+        "name": "Fort Wadsworth",
+        "average_price": 800.0
+    }
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+build_q1.py
+build_q2.py
+build_q3.py
